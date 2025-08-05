@@ -1,0 +1,32 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening"],
+      "responses": ["Hello! How can I help you with our college?"]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["How to get admission?", "Admission process", "How to join?"],
+      "responses": ["Visit our college website and fill out the online application form."]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["What courses are available?", "Courses offered", "Programs available"],
+      "responses": ["We offer B.Tech, MBA, and MCA programs."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["What is the fee?", "Fee structure", "Tell me about fees"],
+      "responses": ["Fee details vary by course. Please check the official website."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you"],
+      "responses": ["Goodbye! Have a great day."]
+    }
+  ]
+}
+
+
+
